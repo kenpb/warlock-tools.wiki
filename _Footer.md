@@ -1,1 +1,1 @@
-Based in the work by @arkonten - https://github.com/arkonten/warlock-tools
+<center>Based in the work by @arkonten - https://github.com/arkonten/warlock-tools</center>
